@@ -1,0 +1,20 @@
+scopes:
+  release:
+    repositories:
+      - your-org/service-a
+      - your-org/service-b
+    workflows:
+      - release.yml
+      - publish.yml
+    refs:
+      - refs/heads/main
+      - refs/heads/release/*
+
+  hotfix:
+    repositories:
+      - your-org/service-a
+    workflows:
+      - hotfix.yml
+    refs:
+      - refs/heads/main
+      - refs/heads/hotfix/*
